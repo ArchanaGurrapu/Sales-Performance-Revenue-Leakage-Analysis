@@ -49,4 +49,4 @@ The project aims to identify sales trends, evaluate profitability, understand ca
 
 ## Dashboard Preview
 
-![Sales Dashboard](Excel/Dashboard_preview.png)
+![Sales Dashboard](Excel/Dashboard_Preview.png)
