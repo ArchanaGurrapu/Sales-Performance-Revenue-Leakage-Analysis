@@ -46,3 +46,7 @@ Sales data can hide performance gaps, order cancellations, and profitability iss
 
 ## Key Outcomes
 The project aims to identify sales trends, evaluate profitability, understand cancellation patterns, and highlight opportunities to improve business performance.
+
+## Dashboard Preview
+
+![Sales Dashboard](Excel/Dashboard_preview.png)
