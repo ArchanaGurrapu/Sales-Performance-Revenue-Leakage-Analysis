@@ -25,7 +25,7 @@ An interactive Power BI dashboard developed to analyze sales performance, revenu
 - Power Query
 
 ## Files
-- `Sales_Performance_Analysis.pbix` – Power BI report file
+- `Sales_Performance_Revenue_Leakage_Analysis.pbix` – Power BI report file
 - `PowerBI_Dashboard_Preview.png` – Dashboard screenshot
 
 ## Key Insights
